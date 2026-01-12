@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Sentix Dashboard",
+  "description": "A high-performance customer sentiment analysis dashboard that transforms raw reviews into actionable visual insights using Gemini 3 Pro reasoning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
